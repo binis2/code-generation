@@ -1,4 +1,7 @@
 # Change Log
+**18-10-2026** ver. 1.4.1
+* Test: Fixed lost state after tests execution. CodeGenExtension now restores the previous application context, executor, query processor, mocks and mappings after each test class.
+
 **08-10-2026** ver. 1.4.0
 * All: Migrated to Java 25 (Java 25 is now the minimum required version).
 * All: Updated dependencies.
