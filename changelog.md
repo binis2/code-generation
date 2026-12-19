@@ -1,4 +1,10 @@
 # Change Log
+**19-12-2026** ver. 1.4.2
+* Core: Fixed default values for byte and short parameters of code enum constructors.
+* Jackson: Fixed primitive arrays (byte[], int[], ...) being handled as wrapper arrays (Byte[], Integer[], ...), which broke their serialization and deserialization.
+* All: Updated dependencies.
+* All: Building the libraries now requires Maven 3.9 or newer.
+
 **18-10-2026** ver. 1.4.1
 * Test: Fixed lost state after tests execution. CodeGenExtension now restores the previous application context, executor, query processor, mocks and mappings after each test class.
 
